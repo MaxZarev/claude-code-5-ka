@@ -1,0 +1,24 @@
+# Secrets & session state
+.env
+cookies.json
+state.json
+*.har
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Local working dirs
+plans/
